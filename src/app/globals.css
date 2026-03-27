@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+/* ========================= */
+/* 🔹 LOADING ANIMATION STYLE */
+/* ========================= */
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #f9fafb; /* warna abu muda */
+  color: #333;
+}
+
+.loader {
+  width: 60px;
+  height: 60px;
+  border: 6px solid #e5e7eb; /* abu muda */
+  border-top-color: #6366f1; /* indigo */
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+.loading-text {
+  margin-top: 16px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #4b5563;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
